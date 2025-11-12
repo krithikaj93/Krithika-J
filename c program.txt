@@ -1,0 +1,413 @@
+// Online C compiler to check whether the number is positive
+#include <stdio.h>
+int main() {
+    int num;
+    printf("enter a number");
+    scanf("%d",&num);
+    if(num>0)
+    printf("the number is positive.\n");
+    return 0;
+}
+
+
+
+
+// Online C compiler to check whether the number is even
+#include <stdio.h>
+int main() {
+    int num;
+    printf("enter a number");
+    scanf("%d",&num);
+    if(num%2==0)
+    printf("the number is even.\n");
+    return 0;
+}
+
+
+
+
+// Online C compiler to check whether a customer is eligeble for a discount 
+#include <stdio.h>
+int main() {
+    int amount;
+    printf("enter your purchase amount");
+    scanf("%d",&amount);
+    if(amount>1000)
+    printf("you get a discount.\n");
+    return 0;
+}
+
+
+
+// Online C compiler to check whether number is negative
+#include <stdio.h>
+int main() {
+    int num;
+    printf("enter a number");
+    scanf("%d",&num);
+    if(num<0)
+    printf("the number is negative.\n");
+    return 0;
+}
+
+
+
+//online C complier to print hello
+#include <stdio.h>
+int main() {
+    printf("hello world!\n");
+    return 0;
+}
+
+
+
+//online C compiler to check basic arithemetic operation
+#include <stdio.h>
+int main() 
+{
+    int a=10,b=6;
+    printf("addition=%d\n",a+b);
+    printf("subtraction=%d\n",a-b);
+    printf("modulus=%d\n",a%b);
+    printf("division=%d\n",a/b);
+    printf("multiplication=%d\n",a*b);
+    return 0;
+}
+
+
+
+//online C compiler to perform arthemetic operation
+#include <stdio.h>
+int main() 
+{
+    int a,b;
+    printf("enter two numbers");
+    scanf("%d%d",&a,&b);
+    printf("add=%d,sub=%d,mod=%d,div=%d,mod=%d;,a+b,a-b,a*b,a/b,a%b");
+    return 0;
+}
+
+
+
+
+//online C compiler to swap two numbers
+#include <stdio.h>
+int main() 
+{
+    int a=6,b=5;
+    printf("before swapping\n");
+    printf("a=%d\t b=%d",a,b);
+    printf("after swapping\n");
+    int temp=a;a=b;b=temp;
+    printf("a=%d\t b=d",a,b);
+    return 0;
+}
+
+
+
+
+
+// Online C compiler to perform logical operator
+#include <stdio.h>
+int main() 
+{
+    int a=10,b=5;
+    printf("%d\n",a&&b);//
+    printf("%d\n",a||b);//
+    printf("%d\n",!b);//
+}
+   
+
+
+
+// Online C compiler to perform relational operator
+#include <stdio.h>
+int main() 
+{
+    int a=5,b=9;
+    printf("%d\n",(a<b) && (a||b));//
+    printf("%d\n",(a>b) && (a=b));//
+    printf("%d\n",(!a) || (!b));//
+}
+
+
+// Online C compiler to perform declaration of variables
+#include <stdio.h>
+int main() 
+{
+    int a=5,b=9;
+    printf("%d\n",(a<b) && (a||b));//
+    printf("%d\n",(a>b) && (a=b));//
+    printf("%d\n",a);
+    printf("%d\n",(!a) || (!b));//
+}
+
+
+
+// Online C compiler to perform ternary operator
+#include <stdio.h>
+int main() 
+{
+    int a=10,b=5,c;
+    c=(a>10)?a:b;
+    printf("c=%d",c);
+}
+
+
+
+
+//online C compiler bitwise operator 
+#include <stdio.h>
+int main() {
+     int a=5,b=3;
+    printf("a & b %d\n", a & b);
+    printf("a|b %d\n",a|b);
+    printf("a^b %d\n",a^b);
+    printf("a<<1 %d\n",a<<1);
+    printf("a<<1 %d\n",a>>1);
+}
+
+
+
+
+//online C compiler to perform comma operator 
+#include <stdio.h>
+int main() {
+    int a,b,c;
+    c=(a=5,b=6,a+b);
+    printf("%d",c);
+    return 0;
+}
+
+
+
+
+//online C compiler to perform basic addition 
+#include <stdio.h>
+int main() {
+    int a=5,b=6,c;
+    c=a+b;
+    printf("%d",c);
+    return 0;
+}
+
+
+
+//online C compiler to number is positive 
+#include <stdio.h>
+int main() {
+    int a;
+    printf("enter number to check positivetly");
+    scanf("%d",&a);
+    if(a>0)
+    printf("given number%d is positive",a);
+    return 0;
+}
+
+
+
+
+//online C compiler to perform positive or negative
+#include <stdio.h>
+int main() {
+    int a;
+    printf("enter a ");
+    scanf("%d",&a);
+    if(a>0)
+    printf("positive number");
+    else
+    printf("negative number");
+    return 0;
+}
+
+
+
+
+//online C compiler to perform eligibale to vote
+#include <stdio.h>
+int main() {
+    int age;
+    printf("enter age ");
+    scanf("%d",&age);
+    if(age>=18)
+    printf("you can vote");
+    else
+    printf("you cant vote");
+    return 0;
+}
+
+
+
+
+//online C compiler to perform simple grading 
+#include <stdio.h>
+int main() {
+    int marks;
+    printf("enter marks");
+    scanf("%d",&marks);
+    if(marks>=90)
+    printf("grade A");
+    else if(marks>=80)
+    printf("grade B");
+    else if(marks>=70)
+    printf("grade C");
+    else if(marks>=60)
+    printf("grade D");
+    else if(marks>=50)
+    printf("grade E");
+    else
+    printf("fail");
+    return 0;
+}
+
+
+
+
+//online C compiler to perform largest of two numbers
+#include <stdio.h>
+int main() {
+  int a,b;
+    printf("enter two num ");
+    scanf("%d",&a,b);
+    if(a>b) {
+    printf("%d is the largest.\n",a);
+    } else if(b>a) {
+    printf("%d is the largest.\n",b);
+    } else {
+        printf("both numbers are equal.\n");
+    }
+    return 0;
+}
+
+
+
+//online c compiler to perform samllest of two numbers
+#include <stdio.h>
+int main() {
+  int a,b,smallest;
+    printf("enter the first number:");
+    scanf("%d",&a);
+    printf("enter the second number:");
+    scanf("%d",&b);
+    smallest=(a<b)?a:b;
+    printf("the smallest num is:%d\n",smallest);
+    return 0;
+}
+
+
+
+//online C compiler to find fibbonci 
+#include <stdio.h>
+int main() {
+    int n,first=0,second=1,next;
+    printf("enter the number of terms:");
+    scanf("%d",&n);
+    printf("fibono series:");
+    for(int i=1; i<=n; i++) {
+    printf("%d",first);
+    next=first+second;
+    first=second;
+    second=next;
+    }
+    return 0;
+}
+
+
+
+//online C program to find logical operators
+#include <stdio.h>
+int main() {
+    int i=1;
+    do
+    {
+        printf("i=%d\n",i);
+        i++;
+    } while(i<=5);
+    return 0;
+    }
+
+
+
+//online c program to perform loop ans summation
+#include <stdio.h>
+int main() {
+    int n ,i ,sum=0;
+    printf("enter n:");
+    scanf("%d",&n);
+    for(i=1;i<=n;i++)
+    {
+        sum=sum+i;
+    }
+    printf("sum=%d",sum);
+    return 0;
+}
+    
+
+
+//online C compiler multiplcation table
+#include <stdio.h>
+int main() {
+    int n;
+    printf("enter to print");
+    scanf("%d",&n);
+    for(int i=1;i<=10;i++) {
+        printf("%d*%d=%d\n",n,i,n*i);
+    }
+    return 0;
+}
+
+
+
+//online c compiler to find sum of digits
+#include <stdio.h>
+int main() {
+    int num,sum=0,digit;
+    printf("enter a number:");
+    scanf("%d",&num);
+    while(num !=0) {
+        digit=num % 10;
+        sum+=digit;
+        num/=10;
+    }
+    printf("sum of digits=%d\n",sum);
+    return 0;
+}
+
+
+
+
+//online c compiler to perform prime numbers
+#include<stdio.h>
+int main() 
+{
+    int num,flag,i;
+    printf("enter num");
+    scanf("%d",&num);
+    for(i=2; i>=num/2; i++)
+    {
+        if(num % i==0)
+        {
+            flag=0;
+            break;
+        }
+    }
+    if (flag==0)
+    printf("%d is not prime",num);
+    else
+    printf("%d is prime",num);
+    return 0;
+}
+
+
+
+//online c compiler to find square of integer
+#include <stdio.h>
+int main() {
+    int num;
+    int square;
+    printf("enter an integer:");
+    scanf("%d",&num);
+    square=num*num;
+    printf("the square of %d is %d\n", num, square);
+    return 0;
+}
